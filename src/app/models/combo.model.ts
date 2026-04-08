@@ -1,6 +1,5 @@
 export interface ComboItem {
   name: string;
-  emoji: string;
 }
 
 export interface Combo {
@@ -10,6 +9,6 @@ export interface Combo {
   originalPrice: number;
   discount: number;
   price: number;
-  emoji: string;
+  image: string; // ✅ Caminho da imagem
   savings: number;
 }

@@ -5,7 +5,7 @@ export interface Order {
     name: string;
     price: number;
     qty: number;
-    emoji: string;
+    image: string; // ✅ Alterado de emoji para image
     isCombo: boolean;
   }[];
   customer: {

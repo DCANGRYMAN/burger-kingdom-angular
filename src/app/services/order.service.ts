@@ -41,7 +41,7 @@ export class OrderService {
     const labels: Record<string, string> = {
       preparing: '🔥 Preparando',
       ready: '✅ Pronto',
-      delivered: '📦 Entregue'
+      delivered: ' Entregue'
     };
     return labels[status] || status;
   }

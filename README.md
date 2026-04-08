@@ -12,7 +12,7 @@ Aplicação Single Page Application (SPA) de hamburgueria desenvolvida em **Angu
 - ✅ **Design responsivo** e moderno
 - ✅ **+28 itens** no cardápio
 
-## 📋 Pré-requisitos
+##  Pré-requisitos
 
 - Node.js 18+ 
 - Angular CLI 17+
@@ -29,7 +29,7 @@ ng serve
 # Acessar http://localhost:4200
 ```
 
-## 📦 Build para produção
+##  Build para produção
 
 ```bash
 ng build

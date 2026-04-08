@@ -28,7 +28,7 @@ export class CartService {
         name: menuItem.name,
         price: menuItem.price,
         qty: 1,
-        emoji: menuItem.emoji,
+        image: menuItem.image, // ✅ Corrigido
         isCombo: false
       };
       this.items.update(items => [...items, newItem]);
@@ -46,7 +46,7 @@ export class CartService {
         name: combo.name,
         price: combo.price,
         qty: 1,
-        emoji: combo.emoji,
+        image: combo.image, // ✅ Corrigido
         isCombo: true
       };
       this.items.update(items => [...items, newItem]);

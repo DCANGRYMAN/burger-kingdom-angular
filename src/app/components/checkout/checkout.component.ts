@@ -11,21 +11,21 @@ import { Router } from '@angular/router';
   imports: [CommonModule, FormsModule],
   template: `
     <section class="checkout-page animate-fade">
-      <h2 class="section-title">📦 Finalizar Pedido</h2>
+      <h2 class="section-title"> Finalizar Pedido</h2>
       
       @if (cartService.itemsList().length === 0) {
         <div class="empty-cart">
-          <div class="empty-emoji">📦</div>
+          <div class="empty-emoji"></div>
           <h3>Carrinho vazio!</h3>
           <p>Adicione itens antes de finalizar o pedido.</p>
-          <button class="btn btn-success" (click)="router.navigate(['/menu'])">📋 Ver Cardápio</button>
+          <button class="btn btn-success" (click)="router.navigate(['/menu'])"> Ver Cardápio</button>
         </div>
       } @else {
         <div class="cart-section">
-          <h3>📋 Resumo do Pedido</h3>
+          <h3> Resumo do Pedido</h3>
           @for (item of cartService.itemsList(); track item.id) {
             <div class="cart-item">
-              <span>{{ item.emoji }} {{ item.name }} x{{ item.qty }}</span>
+              <span>{{ item.name }} x{{ item.qty }}</span>
               <span class="cart-item-price">{{ item.price * item.qty | currency:'BRL':'symbol':'1.2-2' }}</span>
             </div>
           }
